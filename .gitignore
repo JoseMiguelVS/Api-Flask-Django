@@ -172,5 +172,7 @@ poetry.toml
 
 # LSP config files
 pyrightconfig.json
+secrets/firebase-admin.json
+
 
 # End of https://www.toptal.com/developers/gitignore/api/python
